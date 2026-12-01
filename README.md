@@ -4,4 +4,4 @@ IoT-based smart onion storage system designed to monitor temperature and humidit
 
 Explore the interactive implementation of the Smart Onion Storage System:
 
-[ View 3D Simulation](https://srimagesh2795-cyber.github.io/Smart-onion-storage/smart_onion_storage_3d.html)
+[ View 3D Simulation](https://srimagesh2795-cyber.github.io/Smart-onion-storage/)
